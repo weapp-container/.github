@@ -16,8 +16,8 @@
         "repository": "weapp-container/.github",
         "path": "profile/README.md"
       },
-      "reviewedChineseSummary": "组织首页展示 Weapp Container 官网入口和语言切换。",
-      "reviewedChineseSha256": "18d34e1a19e8a03f3698bfafb399c8b3385219f505360c1514c888f548b43fd4",
+      "reviewedChineseSummary": "组织首页介绍小程序运行时和宿主 SDK，突出官网，并提供在线演示、接入指南和 DevTools 下载入口。",
+      "reviewedChineseSha256": "4679956447c95e871495b8a1e2fecb103a3aae5740c95f9e971894505cd64c55",
       "legacyHeadingIds": [
         "development",
         "getting-started",
